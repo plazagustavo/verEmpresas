@@ -9,7 +9,6 @@ gestor_empresas/
 │
 ├── main.py                  ← Punto de entrada
 ├── config.py                ← Lee las credenciales del .env
-├── requirements.txt         ← Dependencias
 │
 ├── core/
 │   ├── models.py            ← Modelos de datos: Empresa, Config
@@ -31,12 +30,14 @@ gestor_empresas/
 
 ## Instalación
 
-Doble clic en `dependencias.bat` y listo.
-
-O manualmente:
-
+Instalar dependencias:
 ```bash
-pip install -r requirements.txt
+supabase
+python-dotenv
+pandas
+openpyxl
+reportlab
+
 ```
 
 Si ya conectaste la base de datos solo tenes que ejecutar el main.py
